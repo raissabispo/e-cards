@@ -1,0 +1,39 @@
+-- Collections
+INSERT INTO tbl_collections (collectionsSetName, releaseDate, totalCardsInCollection)
+VALUES
+('Star Wars: A New Hope', '2024-05-04', 150),
+('Star Wars: The Empire Strikes Back', '2024-11-15', 180),
+('Star Wars: Return of the Jedi', '2025-05-04', 200);
+
+-- Types
+INSERT INTO tbl_types (typeName)
+VALUES
+('Character'),
+('Vehicle'),
+('Weapon'),
+('Event'),
+('Location');
+
+-- HP values
+INSERT INTO tbl_hp (hpValue)
+VALUES
+(2),
+(3),
+(4),
+(5),
+(6),
+(8),
+(10);
+
+-- Cards
+INSERT INTO tbl_cards (cost, type_id, ground_space, aspects, power, text, name, trait, hp_id, rarity, cardNumberInCollection, collection_id)
+VALUES
+(3, 1, 'Ground', 'Force', 4, 'A young Jedi learning the ways of the Force.', 'Luke Skywalker', 'Jedi', 4, 'Rare', 1, 1),
+(5, 1, 'Ground', 'Dark Side', 6, 'Sith Lord with mastery of the Force.', 'Darth Vader', 'Sith', 6, 'Legendary', 2, 1),
+(2, 3, NULL, 'Blaster', 2, 'Standard issue Rebel weapon.', 'DL-44 Blaster', 'Weapon', 2, 'Common', 3, 1),
+(6, 2, 'Space', 'Rebel', 7, 'Fast starfighter used by the Rebellion.', 'X-Wing Starfighter', 'Vehicle', 5, 'Uncommon', 4, 1),
+(8, 2, 'Space', 'Imperial', 9, 'Massive warship of the Empire.', 'Imperial Star Destroyer', 'Capital Ship', 8, 'Rare', 5, 2),
+(4, 4, NULL, 'Battle', NULL, 'Rebel forces launch a surprise attack.', 'Battle of Hoth', 'Event', 3, 'Uncommon', 6, 2),
+(3, 5, 'Ground', 'Neutral', NULL, 'Cantina where smugglers and adventurers gather.', 'Mos Eisley Cantina', 'Location', 2, 'Common', 7, 1),
+(7, 1, 'Ground', 'Force', 8, 'Jedi Master with wisdom and power.', 'Yoda', 'Jedi', 5, 'Legendary', 8, 3),
+(6, 1, 'Ground', 'Dark Side', 7, 'Emperor of the Galactic Empire.', 'Palpatine', 'Sith', 6, 'Legendary', 9, 2);
